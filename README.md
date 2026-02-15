@@ -10,7 +10,7 @@
 ```diff
 + Name: Chris Leizer
 + Rank: Elite Developer
-+ Specialty: Secure Software + AI Systems
++ Specialty: Secure Software + AI Systems + Cyber security
 + Authority: Root Access
 + Status: GOD MODE ACTIVE
 ```
@@ -81,8 +81,8 @@ Relentless Optimization
 
 ## 🛰 COMMAND TERMINAL
 ```yaml
-Email: your@email.com
-LinkedIn: https://linkedin.com/in/yourprofile
+Email: chrisleizer7@email.com
+LinkedIn: www.linkedin.com/in/chris-k-leizer-647864305
 Portfolio: https://yourportfolio.com
 Focus: Elite Engineering + Secure Innovation
 ```
@@ -92,7 +92,7 @@ Focus: Elite Engineering + Secure Innovation
 
 ## 👁 VISITOR TRACKER
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=YOURUSERNAME&label=SYSTEM+VISITORS&color=00ffe0&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=PRO&label=SYSTEM+VISITORS&color=00ffe0&style=for-the-badge"/>
 </p>
 
 ---
